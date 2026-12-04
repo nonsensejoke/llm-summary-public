@@ -12,6 +12,6 @@ Korean recovery: restored 386 summaries and 386 successful request records from 
 
 Database volumes:
 article_summaries.db: 300240896 bytes (286.33 MiB), 6 part(s)
-article_summaries_kr.db: 296697856 bytes (282.95 MiB), 6 part(s)
+article_summaries_kr.db: 296706048 bytes (282.96 MiB), 6 part(s)
 article_summaries_en.db: 293363712 bytes (279.77 MiB), 6 part(s)
 article_summaries_ja.db: 215805952 bytes (205.81 MiB), 5 part(s)
