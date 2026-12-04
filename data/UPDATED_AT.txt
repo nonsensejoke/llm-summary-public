@@ -8,8 +8,10 @@ Source metrics:
 - nat: ingested_articles=0, failed=0, quota_blocked=false, provider_stopped=false, command_exit_code=0, elapsed=00:00:01, openai_tokens=0 (input=0, output=0)
 - articles: ingested_articles=173, failed=0, quota_blocked=false, provider_stopped=false, command_exit_code=0, elapsed=00:04:51, openai_tokens=495235 (input=146516, output=348719)
 - preprint: ingested_articles=0, failed=0, quota_blocked=false, provider_stopped=false, command_exit_code=0, elapsed=00:00:12, openai_tokens=0 (input=0, output=0)
+Korean recovery: restored 386 summaries and 386 successful request records from timed-out run 47284380038; recovered at 2026-12-04T15:14:14.497345+00:00
 
 Database volumes:
 article_summaries.db: 300240896 bytes (286.33 MiB), 6 part(s)
+article_summaries_kr.db: 296697856 bytes (282.95 MiB), 6 part(s)
 article_summaries_en.db: 293363712 bytes (279.77 MiB), 6 part(s)
 article_summaries_ja.db: 215805952 bytes (205.81 MiB), 5 part(s)
