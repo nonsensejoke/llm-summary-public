@@ -1,44 +1,44 @@
 {
   "format_version": 1,
   "database": "article_summaries_ja.db",
-  "size_bytes": 305934336,
-  "sha256": "194ffde611c86e04c463ba4aa7d0b5a14ed24084e55be98929e6af693d8894df",
+  "size_bytes": 306651136,
+  "sha256": "0b8e03e6b8bb1882f33eda74104a8f6bebff384b13e8415342bdcac9c09bf56c",
   "chunk_size_bytes": 50331648,
   "parts": [
     {
       "name": "part-00000",
       "size_bytes": 50331648,
-      "sha256": "76a206674a9feffaf243bea145562d56ecbb56ec14087a2dd5a2b57257f3677b"
+      "sha256": "ec73de43016fb2fa4fe6aff434bee917a67ed31207e5c98beb72abd3ca3e30e3"
     },
     {
       "name": "part-00001",
       "size_bytes": 50331648,
-      "sha256": "1007adcb3bf9f77bd4049c6635042acb2e76a8a2f29999bbf220480f06b9eb89"
+      "sha256": "02c78caaad7067601f1adfc6706b597d02252018000e6d2d7884385e91a994b2"
     },
     {
       "name": "part-00002",
       "size_bytes": 50331648,
-      "sha256": "c523c197a92fdbd5a1839099f8dedf122428974df782e63d162f80679e17b429"
+      "sha256": "4ae2ebc7b566d7ed9588fdc24a5dd33d212a26668a35437999a66d8949d4ce23"
     },
     {
       "name": "part-00003",
       "size_bytes": 50331648,
-      "sha256": "70be47194024ed18057e84eba14aee62f6ff11549884070c043c0ff1b85cb261"
+      "sha256": "51d3efe6f676ea9547e902633475161c76841d5b59649c8708c8e6e34e75c67d"
     },
     {
       "name": "part-00004",
       "size_bytes": 50331648,
-      "sha256": "f09f5c2129cb74b7c3d6ab3374b197707412b787a03d84e42fc8cb86e0deea20"
+      "sha256": "429d91d04cdf8e2ce84fb973f46f4327461109a0010f77edf12da4f57c0f47a2"
     },
     {
       "name": "part-00005",
       "size_bytes": 50331648,
-      "sha256": "a17ad1a8ed02aae69c469a8661f1d87c554f3ccb3a29ea140cd74ea39b1fcf88"
+      "sha256": "9f5ce42ce9d10d6f1367fe36c3153c262b592a343f964294d335597d167d2d32"
     },
     {
       "name": "part-00006",
-      "size_bytes": 3944448,
-      "sha256": "8a23bf5dae9447ca69da181f356d7277775a8d679103c3e0c19470dc690a80e3"
+      "size_bytes": 4661248,
+      "sha256": "a05e83489bcf2c32021e39c86beff6a0176af3eabdaa9ca639586bb97cf9ec63"
     }
   ]
 }
