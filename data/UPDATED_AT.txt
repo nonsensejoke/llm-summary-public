@@ -1,4 +1,4 @@
-Last updated: 2026-12-08 11:10:33 UTC
+Last updated: 2026-12-08 23:46:03 UTC
 Run status: partial_failure
 Input repo: nonsensejoke/literature-data-public
 Sources: nat, articles, preprint
@@ -10,7 +10,4 @@ Source metrics:
 - preprint: ingested_articles=0, failed=20, quota_blocked=false, provider_stopped=true, command_exit_code=0, elapsed=00:01:40, openai_tokens=0 (input=0, output=0), runtime_budget_exhausted=false
 
 Database volumes:
-article_summaries.db: 308436992 bytes (294.15 MiB), 7 part(s)
-article_summaries_kr.db: 305127424 bytes (290.99 MiB), 7 part(s)
-article_summaries_en.db: 301826048 bytes (287.84 MiB), 6 part(s)
-article_summaries_ja.db: 306651136 bytes (292.45 MiB), 7 part(s)
+article_summaries.db: 308465664 bytes (294.18 MiB), 7 part(s)
