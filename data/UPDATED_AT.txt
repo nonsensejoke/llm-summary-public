@@ -1,4 +1,4 @@
-Last updated: 2026-12-08 23:46:03 UTC
+Last updated: 2026-12-09 00:53:34 UTC
 Run status: partial_failure
 Input repo: nonsensejoke/literature-data-public
 Sources: nat, articles, preprint
@@ -6,8 +6,8 @@ Limit per source: 2000
 OpenAI token accounting: process-local input + output usage; OpenRouter excluded
 Source metrics:
 - nat: ingested_articles=0, failed=0, quota_blocked=false, provider_stopped=false, command_exit_code=0, elapsed=00:00:01, openai_tokens=0 (input=0, output=0), runtime_budget_exhausted=false
-- articles: ingested_articles=0, failed=20, quota_blocked=false, provider_stopped=true, command_exit_code=0, elapsed=00:01:32, openai_tokens=0 (input=0, output=0), runtime_budget_exhausted=false
-- preprint: ingested_articles=0, failed=20, quota_blocked=false, provider_stopped=true, command_exit_code=0, elapsed=00:01:40, openai_tokens=0 (input=0, output=0), runtime_budget_exhausted=false
+- articles: ingested_articles=150, failed=1, quota_blocked=false, provider_stopped=true, command_exit_code=0, elapsed=00:03:00, openai_tokens=440008 (input=126233, output=313775), runtime_budget_exhausted=false
+- preprint: ingested_articles=1533, failed=0, quota_blocked=false, provider_stopped=false, command_exit_code=0, elapsed=00:23:23, openai_tokens=4661260 (input=1360611, output=3300649), runtime_budget_exhausted=false
 
 Database volumes:
-article_summaries.db: 308465664 bytes (294.18 MiB), 7 part(s)
+article_summaries.db: 316018688 bytes (301.38 MiB), 7 part(s)
