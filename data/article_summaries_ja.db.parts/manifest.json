@@ -1,44 +1,44 @@
 {
   "format_version": 1,
   "database": "article_summaries_ja.db",
-  "size_bytes": 308154368,
-  "sha256": "23f33640751213161d23f29f274391e441eee8561e96c1376cfa4dec889b15a0",
+  "size_bytes": 309624832,
+  "sha256": "97ed3aeb0b58d49981331383d8c6fc5f616cfcfe6946d8d24eebe7ad7b519d21",
   "chunk_size_bytes": 50331648,
   "parts": [
     {
       "name": "part-00000",
       "size_bytes": 50331648,
-      "sha256": "ea79649631186394124219a4cb18584ab1af8224a9c9975601c668c7aa074730"
+      "sha256": "1b66691818e66d14de502ff6bfd7047e15989d85563e8602ece92e520451dca5"
     },
     {
       "name": "part-00001",
       "size_bytes": 50331648,
-      "sha256": "87bfa99df72800e1272e6c8ef1a9fdc4bdea3078f13924d80d869beb3cef8d22"
+      "sha256": "24319a37231b553e00c060cb720d78f80306ded6a14eba1c90e263f639e2ad83"
     },
     {
       "name": "part-00002",
       "size_bytes": 50331648,
-      "sha256": "1157247c944dfda253ca868dea84d5daa7b6fe8342e1ffab80d2d7e6fd9862dd"
+      "sha256": "144d75367584f3840d9fbfb36afa82005109ca2758633ec58494224064c2f966"
     },
     {
       "name": "part-00003",
       "size_bytes": 50331648,
-      "sha256": "53faecc39436407fa8111e5708379a7dce8b5cf8b0180c9f440d0f24efa3b7d9"
+      "sha256": "8bc183d186cee1da50a096147aa8ca1955b9977dc2896b46becc4f8f16dbbee7"
     },
     {
       "name": "part-00004",
       "size_bytes": 50331648,
-      "sha256": "4188566a4358926abb10a0dec3d8ff183ab585964980bb99c956b01601ba2a34"
+      "sha256": "66ad88de03265939de1d78516d1856d360da63b56ca066f6de471927721cc047"
     },
     {
       "name": "part-00005",
       "size_bytes": 50331648,
-      "sha256": "e2388aaf39bead2add117503d3278a75dbec04bfb8147b50df0a1687490342ff"
+      "sha256": "1803ae9aeb487a1aef797cf7e27bb69001a964e629fdd13ffb8d2f2b64155650"
     },
     {
       "name": "part-00006",
-      "size_bytes": 6164480,
-      "sha256": "d41a5fe551da2d59886b182963e3159602b89093cc031867189d9b9adadfc4f6"
+      "size_bytes": 7634944,
+      "sha256": "c10b7b06173fe1e297ee9d3dc951d7e1033d46c1781e80b3ba88fbd8b7d70884"
     }
   ]
 }
