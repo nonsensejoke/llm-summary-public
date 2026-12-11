@@ -1,44 +1,44 @@
 {
   "format_version": 1,
   "database": "article_summaries_kr.db",
-  "size_bytes": 318492672,
-  "sha256": "ae262fa35a593d8f22ede3045d8ea421f44239c6c79788b2472e8ffaa6054581",
+  "size_bytes": 321155072,
+  "sha256": "5d8fcf1dae3198caad1184f8ae416ab8dd9fd7d9990bc2cd2f6515dffa85f108",
   "chunk_size_bytes": 50331648,
   "parts": [
     {
       "name": "part-00000",
       "size_bytes": 50331648,
-      "sha256": "1e8a8800d499a697edd564aaad7dc48b486fca9ac797f99048eb3068f3aa7f41"
+      "sha256": "8e4498c6342a05bb83b0f39e8197f146c8efe036b0d544b74103a35eea869023"
     },
     {
       "name": "part-00001",
       "size_bytes": 50331648,
-      "sha256": "f540ee6c27916241f9dcdf0050204ac81b57814feba58fd2db86a925301cb05e"
+      "sha256": "47d17289e7cd4a6f05e0338ff1ba9821a6962b37521a331d1af7c0eb9643c2f7"
     },
     {
       "name": "part-00002",
       "size_bytes": 50331648,
-      "sha256": "b212ab21f98cd5e47db0fb310083682e6834c0731657868b800d2f795c2c94d0"
+      "sha256": "cf807e64cea84b7843181256ef2aeeafe8e595ec16b7d4d2d0cf0b1973736f9e"
     },
     {
       "name": "part-00003",
       "size_bytes": 50331648,
-      "sha256": "e0425dde722762ccdac7ca8b89686d0134fb7ed15c56a147743bf03cbba54a63"
+      "sha256": "e8cd84b7370c6c0f9f39d17f633fef76659250daa5fcbc6bd667b1d67e2b95ca"
     },
     {
       "name": "part-00004",
       "size_bytes": 50331648,
-      "sha256": "e19ad8faa678168b72a4226f8da992dcb524e16c7e6a080c740e7f94e771ad63"
+      "sha256": "e74cfa1c976e1bff22c2161434d0efed6db5c0563c22a45a8b63c0bb206bfeac"
     },
     {
       "name": "part-00005",
       "size_bytes": 50331648,
-      "sha256": "f6b90b207c5b669f865dd0f42e899dc0a28d3ced40ab58033c023c8db757faf0"
+      "sha256": "bd3444cf54a9e8c1571bb7122d5b31030341a8eafae52b597e2742ef8471105d"
     },
     {
       "name": "part-00006",
-      "size_bytes": 16502784,
-      "sha256": "004cce05753723581b9e0b3876ffac62d6b2982bd7ed8432044537a6c62434a5"
+      "size_bytes": 19165184,
+      "sha256": "8c6f5cb638edd0ebd08dd010b0cfad7aaf9e6bc18cdc3088f000074cc3552e52"
     }
   ]
 }
