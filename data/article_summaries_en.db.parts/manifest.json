@@ -1,44 +1,44 @@
 {
   "format_version": 1,
   "database": "article_summaries_en.db",
-  "size_bytes": 313188352,
-  "sha256": "28bb97279e3563439d7746e44a3840e3d3ebc738dad86bd7db857858857263d1",
+  "size_bytes": 315469824,
+  "sha256": "647244329b615450309a7ef2653faef5ca780e82de4f7bdc92db11eb780fdb19",
   "chunk_size_bytes": 50331648,
   "parts": [
     {
       "name": "part-00000",
       "size_bytes": 50331648,
-      "sha256": "04f82bf8ce7495c0e00d24019963c101641d30f5d513070bb331959ad8ab5637"
+      "sha256": "412bd6625b1750df0553458cf404945b52b401d47f828cefea2d26738968789a"
     },
     {
       "name": "part-00001",
       "size_bytes": 50331648,
-      "sha256": "5f52a0b2fd2b4b39767e2d8e4fe721a8d2b36b358ce242b36d6312440bb5105e"
+      "sha256": "1f0ff6eb0a357bb627dc941cb17aee2733da645b9d2e00af9a134bcb3b58449d"
     },
     {
       "name": "part-00002",
       "size_bytes": 50331648,
-      "sha256": "cb61db3f02bc567ca9162a610984f6e27f72f6082e22338c700c6a46975d4114"
+      "sha256": "4c41c140c7f8f6d345b2eb565737ad85180949abe003c8366981d144529c75eb"
     },
     {
       "name": "part-00003",
       "size_bytes": 50331648,
-      "sha256": "66b1bab381164fa24866e46f91255deff75f3228487781a236ca9bd0d857fdfe"
+      "sha256": "10cdfd8e354b919c076933ca2ee620259999a529f0af6145336c8a9f4692288c"
     },
     {
       "name": "part-00004",
       "size_bytes": 50331648,
-      "sha256": "91c49cf0573b413b5f0ae166cdbeefd20b06c07b1bc8927f4fb1740d0a2cba30"
+      "sha256": "12f8d0bffdfd26886da7cd8106399dc6c1cbb54703d1a0bc73e186357654427d"
     },
     {
       "name": "part-00005",
       "size_bytes": 50331648,
-      "sha256": "93d0688eaeaca45eccde7fb59d97e82304eec7cd2679205d10e5902693fee042"
+      "sha256": "05fa4d1345fcf47c2b286b3f401ee9141e130b57126496d7f7ad70ed147df215"
     },
     {
       "name": "part-00006",
-      "size_bytes": 11198464,
-      "sha256": "1bcaae9597eb850e9445d91f367dce60d32326fcf379ee610e54dd854c1d8c12"
+      "size_bytes": 13479936,
+      "sha256": "d3015c82205450cf28b45d23858b64d5c3251f5c9e98a375b686ed4bc66a9361"
     }
   ]
 }
