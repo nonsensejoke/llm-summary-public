@@ -1,14 +1,14 @@
 {
   "format_version": 1,
   "database": "article_summaries_en.db",
-  "size_bytes": 317603840,
-  "sha256": "8fda355caa09d96e3272e8997767b0c030f5f185be131772328f08f3e6c2a685",
+  "size_bytes": 317616128,
+  "sha256": "37a5fb571c3992c9f06f142cd40079abdafd1cfebbf5549b3234cd0be18c92ed",
   "chunk_size_bytes": 50331648,
   "parts": [
     {
       "name": "part-00000",
       "size_bytes": 50331648,
-      "sha256": "8d344874ad93849c3b110c5dd1f1a6d05f78bdf4e894d84108a617f0d83324ab"
+      "sha256": "fd3e064666e2db680909544c3f83adf701aed24dfc40e1f39ca5ba6d43b856a0"
     },
     {
       "name": "part-00001",
@@ -33,12 +33,12 @@
     {
       "name": "part-00005",
       "size_bytes": 50331648,
-      "sha256": "a3f011e82c4ac3bf8f99e5374ef759e4cf6b65640741969cf2bdb93be8380964"
+      "sha256": "c10fcdacdcb9a2cb9c0618ce4c46574e0a22e045e38ee94b5f79eab016de9872"
     },
     {
       "name": "part-00006",
-      "size_bytes": 15613952,
-      "sha256": "de4f3c0d64b86b70796483b4d3b8b4998fe842d2c84babd489fec39a1161a4aa"
+      "size_bytes": 15626240,
+      "sha256": "a458f038f6b2dbe89125047abb588c5e127ba21f6adba6aa60af6be2c2537c4f"
     }
   ]
 }
