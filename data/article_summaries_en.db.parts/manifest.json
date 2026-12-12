@@ -1,44 +1,44 @@
 {
   "format_version": 1,
   "database": "article_summaries_en.db",
-  "size_bytes": 317616128,
-  "sha256": "37a5fb571c3992c9f06f142cd40079abdafd1cfebbf5549b3234cd0be18c92ed",
+  "size_bytes": 319926272,
+  "sha256": "1336f46cd439ad925d604e20a145a3c9ea1f0354c2fdfa171578db7c78bf8fe5",
   "chunk_size_bytes": 50331648,
   "parts": [
     {
       "name": "part-00000",
       "size_bytes": 50331648,
-      "sha256": "fd3e064666e2db680909544c3f83adf701aed24dfc40e1f39ca5ba6d43b856a0"
+      "sha256": "8a6a2f1c8a86734df20fda4471a5ef89e3a394bde62aee0c374029bda3f9f9a1"
     },
     {
       "name": "part-00001",
       "size_bytes": 50331648,
-      "sha256": "0b5be4fdd81e43227dbdf17fadafb532f2e307bb3dab22f871c6c6506c155d0e"
+      "sha256": "3b48b4522a71f6bf6396fed23c9cc86fff1c4433ce425713fa132aed808d75ed"
     },
     {
       "name": "part-00002",
       "size_bytes": 50331648,
-      "sha256": "f22a8b1624fc342b5d34423af2f4700101809a48ce464839efeb0f2a0c4ce5b5"
+      "sha256": "516506ae46673f8c2a7e3db5dd0ebd2e399177266243e18ae50a217b7a548145"
     },
     {
       "name": "part-00003",
       "size_bytes": 50331648,
-      "sha256": "ef201c959088fba6e71c948d168cf8d889603205d5576d865e08cf1de8aa6051"
+      "sha256": "57b27afdd8741caf2e391534087b3f0750c0b70e4399b1c0854987855125702d"
     },
     {
       "name": "part-00004",
       "size_bytes": 50331648,
-      "sha256": "fb543f734a89c3afb11b13f4c631fbc989c2d1785affe05bf0fdb977cd49a994"
+      "sha256": "7d509cadb0d1f9b11af217ac6ecdff1152156aa1fcabc0dd18c8833c63a9bfe8"
     },
     {
       "name": "part-00005",
       "size_bytes": 50331648,
-      "sha256": "c10fcdacdcb9a2cb9c0618ce4c46574e0a22e045e38ee94b5f79eab016de9872"
+      "sha256": "dabc0a07d3cd8d0b223e03cf70f7eeef7679c11ea958676cff39df30584f4425"
     },
     {
       "name": "part-00006",
-      "size_bytes": 15626240,
-      "sha256": "a458f038f6b2dbe89125047abb588c5e127ba21f6adba6aa60af6be2c2537c4f"
+      "size_bytes": 17936384,
+      "sha256": "7acc6f09d5cdad18afa3125bc17aa13517f50102372679e2a4be39fadc438a5e"
     }
   ]
 }
