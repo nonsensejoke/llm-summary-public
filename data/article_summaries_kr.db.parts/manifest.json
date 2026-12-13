@@ -1,44 +1,44 @@
 {
   "format_version": 1,
   "database": "article_summaries_kr.db",
-  "size_bytes": 324882432,
-  "sha256": "c7a2396207230da43a110081315c5d308a7f4dafea70c8068f2de15dc1262ca4",
+  "size_bytes": 325013504,
+  "sha256": "5e6c99a6423faadc525f24b8887dd8e32ef9a5db4bf05fcb6ed252e34faa5f0a",
   "chunk_size_bytes": 50331648,
   "parts": [
     {
       "name": "part-00000",
       "size_bytes": 50331648,
-      "sha256": "4c448a0284bdf2bd651e627618d7a73982a21ff90a68c7bb87f6beb6f0a894a0"
+      "sha256": "ebb118c588565e3e188f05c1496123198989c5a2957c1b3b986f4d579583f59a"
     },
     {
       "name": "part-00001",
       "size_bytes": 50331648,
-      "sha256": "5749243bf35d5a4732e0df106eb0c968f1469c65b4e8d00c9ec1e697178ec251"
+      "sha256": "92d72756d51ac9c34588bb5fe6281a1f3d40e613f761c11ed65190ee1fa4c94d"
     },
     {
       "name": "part-00002",
       "size_bytes": 50331648,
-      "sha256": "2eb4c5df303978f08f028b4fea7e58cc525f45a64c9ed078a9ac4f4019bfe259"
+      "sha256": "bb62274af68fc105c0416097a6bdb9be2344e8ecaac32a47c02182dabe25424c"
     },
     {
       "name": "part-00003",
       "size_bytes": 50331648,
-      "sha256": "ed1384c54a263bb2a517129b83bda1635e1a4318fb0f8cbef0204a2bdf9f73de"
+      "sha256": "104c1f0544e8e0922309cc402a1df0ab9bd2aff570cac8450b98d43fa4c40221"
     },
     {
       "name": "part-00004",
       "size_bytes": 50331648,
-      "sha256": "bd4fa52fa104a6677321f82201497a94a21693860b27f8965fee944905a2fd2a"
+      "sha256": "e4c405f654ca06f375d1869f163b6794dfa00d6d0e2c7e3c0b82f36ee2e56980"
     },
     {
       "name": "part-00005",
       "size_bytes": 50331648,
-      "sha256": "cc10d92e048077eefb3ae8879823b3aea0c710e969593b87095a86341ea36086"
+      "sha256": "80fbb8e341e863e908fc6ea973b8f2606232b4fb03b8d32f9a12445942b46bd7"
     },
     {
       "name": "part-00006",
-      "size_bytes": 22892544,
-      "sha256": "f5a8643db010818663242ecb694f4391d4ef88ecb199b4ee74f86c20b922b8ac"
+      "size_bytes": 23023616,
+      "sha256": "d4ad1a7ca54fbf3c95553ffc32820526e24c097719a44c336c39f7d624073e6c"
     }
   ]
 }
