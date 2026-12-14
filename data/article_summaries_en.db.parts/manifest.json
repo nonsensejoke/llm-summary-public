@@ -1,44 +1,44 @@
 {
   "format_version": 1,
   "database": "article_summaries_en.db",
-  "size_bytes": 321445888,
-  "sha256": "3ebe981ea49274346e30c9eadfbfd97767346cf5d7e560a784466841b5f817b8",
+  "size_bytes": 321630208,
+  "sha256": "aeb6bcc2714cc9df316d94b374e61787f1ad8bce9d1a1c14dad0d69228da483a",
   "chunk_size_bytes": 50331648,
   "parts": [
     {
       "name": "part-00000",
       "size_bytes": 50331648,
-      "sha256": "20225d7b0d091978c73b9a277726038e9c03d08ba21ee2fbc60bcf156975aa34"
+      "sha256": "921a108931e8a822c6ecff7bc313dccc228599a1419fd83ca9a88e0ca0a29107"
     },
     {
       "name": "part-00001",
       "size_bytes": 50331648,
-      "sha256": "828c2890b5a20184050c891d0421439249043ed32c68b2a945c257ab10fc9d77"
+      "sha256": "c75364dd8c512067b3ddc8f5f195abe82a6f2e59658b146e627f2ffd23088491"
     },
     {
       "name": "part-00002",
       "size_bytes": 50331648,
-      "sha256": "8d83b6c184e67a72bfefc06fd1792ceceb0ba79db3da3e3ad8efbea7645d1b27"
+      "sha256": "7e62b3270cb17f2b1878aff23cf8fe8cc5707e3c7c571dad6aa6409a39c7d301"
     },
     {
       "name": "part-00003",
       "size_bytes": 50331648,
-      "sha256": "1a71c17fb018b52fcf52d5f98a155bb40c570cc165e64e9e278600c7fc882a5e"
+      "sha256": "d1c51c799aba573614e1d242fe0aca3e81aea0994d6058a76791c1a2b33fda7f"
     },
     {
       "name": "part-00004",
       "size_bytes": 50331648,
-      "sha256": "774364e278219237556b3cee8a33f8050aa4d1578d7108b3d3d5e4af8c75ed48"
+      "sha256": "677bfda31aa3b2640a977a6e97569413017d773ac36f15884df2ce62c4b35f10"
     },
     {
       "name": "part-00005",
       "size_bytes": 50331648,
-      "sha256": "5eea41f6da0f24b74b684e3766d551a5b4db108cdad632cee0ce3b184755f3f3"
+      "sha256": "ed9b013004e5b21cb832b986ae3fe9cc6e293ad85b2a6d4559db0c81ffc3a6d4"
     },
     {
       "name": "part-00006",
-      "size_bytes": 19456000,
-      "sha256": "d9c8fce93ae3fc328719c7dd2bce02642b98f8a15c8ddeff1d7afe6ac15ae874"
+      "size_bytes": 19640320,
+      "sha256": "f1db2492e96fadc16750e40a16c12a27d0f4390183d622ab06c45ccc3bd5f5f2"
     }
   ]
 }
