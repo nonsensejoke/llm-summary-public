@@ -1,44 +1,44 @@
 {
   "format_version": 1,
   "database": "article_summaries_kr.db",
-  "size_bytes": 325210112,
-  "sha256": "147d431dff3a8272f6bc6bd574dc47db6d9330505298f79783034441a8ccc2b2",
+  "size_bytes": 327008256,
+  "sha256": "8fccfd273044ee50f9139772434129eddea1aeb08b42037a0dc6fe4cb1d63ca5",
   "chunk_size_bytes": 50331648,
   "parts": [
     {
       "name": "part-00000",
       "size_bytes": 50331648,
-      "sha256": "b6fe0b645a39355917ca7191e9b26e44a648755c08a015c5439e7b01822e51e8"
+      "sha256": "1e9295afc14401534dff1d0a67139f429313bc71312d425d32e26e3a82fb8a13"
     },
     {
       "name": "part-00001",
       "size_bytes": 50331648,
-      "sha256": "686ecbd857e4d24f8b16928b68a95f3be4b503e0f35cf8443d300579d5617cb2"
+      "sha256": "b2c52541bfb5e64ddfd1fb6e05886fae7c56d4c20afccef7f39770d7870310aa"
     },
     {
       "name": "part-00002",
       "size_bytes": 50331648,
-      "sha256": "cd0787df0c0cb332e46a4eececb20afc07f572109ef35c4d7da8102066c5ade2"
+      "sha256": "e4f2a78c3d82197bd8bd2eb16cbb55151a2822dace48bd58001daf6d3cccc2f7"
     },
     {
       "name": "part-00003",
       "size_bytes": 50331648,
-      "sha256": "a527cfa7578ee02464cf3f4a3a40ddbfa5933b0a98c2355352fb17ffcfb7b1b6"
+      "sha256": "d62c081f73ae73b3d155b001f88d477ef4fb793ab19b0d84de2fbdc8807cd4dc"
     },
     {
       "name": "part-00004",
       "size_bytes": 50331648,
-      "sha256": "0f247c3da7d4cfffe9fe1e79cc532cbb4fb2df3250b5720b2059045af25c07d9"
+      "sha256": "a0c1bde8bcd7868c9c211d72e7523271f1df03d5a245e163c8bc8bb3b25e625c"
     },
     {
       "name": "part-00005",
       "size_bytes": 50331648,
-      "sha256": "ea0066778d5db2549cd09c197134afe2d32f9c5c6353cc75fb5ba36060f82363"
+      "sha256": "50825f6c3d07c99377857594d6c8b0dfd551fe23e2fe88a2cbd823465ef7ce00"
     },
     {
       "name": "part-00006",
-      "size_bytes": 23220224,
-      "sha256": "aabfc5c7408a614ca5c82ea435b5a0abf8f2a054b71b505d26c1b3bfb3151e43"
+      "size_bytes": 25018368,
+      "sha256": "7e64f4cf661f37a1e5d3bb1e4691e9cd761426fdf66918e210c92cbbaaaaabd4"
     }
   ]
 }
