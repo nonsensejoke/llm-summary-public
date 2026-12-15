@@ -1,44 +1,44 @@
 {
   "format_version": 1,
   "database": "article_summaries_kr.db",
-  "size_bytes": 327008256,
-  "sha256": "8fccfd273044ee50f9139772434129eddea1aeb08b42037a0dc6fe4cb1d63ca5",
+  "size_bytes": 329302016,
+  "sha256": "394eeebd841aa08432157e4765495a0e7e00e4ae3f3a45e92987ee407b43a4a3",
   "chunk_size_bytes": 50331648,
   "parts": [
     {
       "name": "part-00000",
       "size_bytes": 50331648,
-      "sha256": "1e9295afc14401534dff1d0a67139f429313bc71312d425d32e26e3a82fb8a13"
+      "sha256": "2d62e92b67109d880a95be505d84a1a91b6aea390df4ac217ea9925ede98189b"
     },
     {
       "name": "part-00001",
       "size_bytes": 50331648,
-      "sha256": "b2c52541bfb5e64ddfd1fb6e05886fae7c56d4c20afccef7f39770d7870310aa"
+      "sha256": "044ebb774528300c03dd4118f9c44804d59f6d24ee192cef5cc87d44f84bc9a2"
     },
     {
       "name": "part-00002",
       "size_bytes": 50331648,
-      "sha256": "e4f2a78c3d82197bd8bd2eb16cbb55151a2822dace48bd58001daf6d3cccc2f7"
+      "sha256": "88fa1f38280c2ef4a246ddf7e425a9dab7920abb04f55808669dd0cb1457e940"
     },
     {
       "name": "part-00003",
       "size_bytes": 50331648,
-      "sha256": "d62c081f73ae73b3d155b001f88d477ef4fb793ab19b0d84de2fbdc8807cd4dc"
+      "sha256": "c186b85e3bda342e794021438bf9c5c630b6beb149f0a1d0e009ce6170846063"
     },
     {
       "name": "part-00004",
       "size_bytes": 50331648,
-      "sha256": "a0c1bde8bcd7868c9c211d72e7523271f1df03d5a245e163c8bc8bb3b25e625c"
+      "sha256": "c5945558cb8eafc596a442de16b9f2fb5d3485273dd63365d26adb49515a3f48"
     },
     {
       "name": "part-00005",
       "size_bytes": 50331648,
-      "sha256": "50825f6c3d07c99377857594d6c8b0dfd551fe23e2fe88a2cbd823465ef7ce00"
+      "sha256": "ddce9c71d1df8a5582e6da0f07f81fee8a10ca149049730c3ce9ee231b647d99"
     },
     {
       "name": "part-00006",
-      "size_bytes": 25018368,
-      "sha256": "7e64f4cf661f37a1e5d3bb1e4691e9cd761426fdf66918e210c92cbbaaaaabd4"
+      "size_bytes": 27312128,
+      "sha256": "a503acac523dbda78a077f89024bfd1796c2ed5b67e30026bbc298b3925386b6"
     }
   ]
 }
