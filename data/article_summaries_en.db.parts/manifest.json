@@ -1,44 +1,44 @@
 {
   "format_version": 1,
   "database": "article_summaries_en.db",
-  "size_bytes": 321630208,
-  "sha256": "aeb6bcc2714cc9df316d94b374e61787f1ad8bce9d1a1c14dad0d69228da483a",
+  "size_bytes": 323919872,
+  "sha256": "03d6bb1d503bb58c4c7a057e5013153e89532b5f25495773c2d50a4a3a6245c5",
   "chunk_size_bytes": 50331648,
   "parts": [
     {
       "name": "part-00000",
       "size_bytes": 50331648,
-      "sha256": "921a108931e8a822c6ecff7bc313dccc228599a1419fd83ca9a88e0ca0a29107"
+      "sha256": "4d93ea6988ccf63216955abb606b516a1c3c1d86c8600ffb57ff87dca22a6331"
     },
     {
       "name": "part-00001",
       "size_bytes": 50331648,
-      "sha256": "c75364dd8c512067b3ddc8f5f195abe82a6f2e59658b146e627f2ffd23088491"
+      "sha256": "f88f40726a6aec3bc9c3ebe135a6bd036233cd8f4e651794d29bac39c737ae8c"
     },
     {
       "name": "part-00002",
       "size_bytes": 50331648,
-      "sha256": "7e62b3270cb17f2b1878aff23cf8fe8cc5707e3c7c571dad6aa6409a39c7d301"
+      "sha256": "4bb1113302ed0c37d42b0799da854eb3e4cb0277dc8ec9c2a9412da4e0b2aaf6"
     },
     {
       "name": "part-00003",
       "size_bytes": 50331648,
-      "sha256": "d1c51c799aba573614e1d242fe0aca3e81aea0994d6058a76791c1a2b33fda7f"
+      "sha256": "8bab97f0ab310c0b9b3fbd22cbadc10c162dd1b0a65932f129fd37c3c32c1954"
     },
     {
       "name": "part-00004",
       "size_bytes": 50331648,
-      "sha256": "677bfda31aa3b2640a977a6e97569413017d773ac36f15884df2ce62c4b35f10"
+      "sha256": "9d96bd5a10ee7b57b3e678acee018d4e124701b3c7a201d507a79ed703d37c66"
     },
     {
       "name": "part-00005",
       "size_bytes": 50331648,
-      "sha256": "ed9b013004e5b21cb832b986ae3fe9cc6e293ad85b2a6d4559db0c81ffc3a6d4"
+      "sha256": "d2c5ed67796b8b9d1c09d0af304ef8102954d9cca52c800cce1468bfb364b379"
     },
     {
       "name": "part-00006",
-      "size_bytes": 19640320,
-      "sha256": "f1db2492e96fadc16750e40a16c12a27d0f4390183d622ab06c45ccc3bd5f5f2"
+      "size_bytes": 21929984,
+      "sha256": "dc09b56dcec830fab72f9a9f450761ac5985bcf96c598849edabc56257548c67"
     }
   ]
 }
