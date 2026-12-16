@@ -1,44 +1,44 @@
 {
   "format_version": 1,
   "database": "article_summaries_kr.db",
-  "size_bytes": 329322496,
-  "sha256": "bafad328fcf3a806aa4d0c28e27d181e64104225228f31cdaa81121991af7898",
+  "size_bytes": 335872000,
+  "sha256": "5015d23f19d2d72855c192337f2cd832883166519f4255e0f57910e0c338b92d",
   "chunk_size_bytes": 50331648,
   "parts": [
     {
       "name": "part-00000",
       "size_bytes": 50331648,
-      "sha256": "5e13596ed04b64c21d2fd175fbc06ba7ff5e9e01f96a12b503476e637085253d"
+      "sha256": "7e75fabcb3b3505bf46ec02267c108b5a993be135a93babb2740a5d727e214da"
     },
     {
       "name": "part-00001",
       "size_bytes": 50331648,
-      "sha256": "0de35b1faca37601710a6d056a2cca4da1cde16b5909576faeaa50eef3de5377"
+      "sha256": "53d77e650cdb0e5b0b67341a9c282e97fc7396395e7a2e51833736d7ab1a08d0"
     },
     {
       "name": "part-00002",
       "size_bytes": 50331648,
-      "sha256": "4123c16fd07af48217e5c63932a545817bb4aae03431fbe5eeea10ff83a7ca6f"
+      "sha256": "1fd5e1b922bd8271b008888724a5cbb7549e2b87640cc518459c0570d419511d"
     },
     {
       "name": "part-00003",
       "size_bytes": 50331648,
-      "sha256": "7e628bd165d4516a9250a3ae17ff4996290d7bcde4844dd2bc8ac770ce04a7c0"
+      "sha256": "943373e23c8fbb7fd5a167a947f9ef0714ba8a53be7fbf1f797a611410f7ce16"
     },
     {
       "name": "part-00004",
       "size_bytes": 50331648,
-      "sha256": "90a22dd5efad9ce98a1078df366a66867f28d86c7ee69bd80d22e7083e1cfb18"
+      "sha256": "ae531c598ca4ac75523a22e5fd9c45adcd42ed4fcd42177e010aa7b5ee1ac74d"
     },
     {
       "name": "part-00005",
       "size_bytes": 50331648,
-      "sha256": "717a2c5597ef37b4e38e17ebbbcecfdc175a9bb8f1a3a346d727f87897017c59"
+      "sha256": "2057f15672e6c09c3a275105c905d172fbe6451d442c8549e8f1bb112fde68f6"
     },
     {
       "name": "part-00006",
-      "size_bytes": 27332608,
-      "sha256": "87acc7ae036a41f823ef143707d3d8247abda157753cf1925d3aede11f298356"
+      "size_bytes": 33882112,
+      "sha256": "8ed67ce75b364814ef46daa1705874db9580c9c1a5ea7df72ca82449306f4838"
     }
   ]
 }
