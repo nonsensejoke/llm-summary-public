@@ -1,44 +1,44 @@
 {
   "format_version": 1,
   "database": "article_summaries_en.db",
-  "size_bytes": 325713920,
-  "sha256": "f8a9f5d14136c7c3f8dd3098e2e66ee8788fd50addd1cfafde853a32d036a9d0",
+  "size_bytes": 332341248,
+  "sha256": "58b96bff1ddeca57b5971a7528409d4b3e448586a32bf237d77529c98a6928a5",
   "chunk_size_bytes": 50331648,
   "parts": [
     {
       "name": "part-00000",
       "size_bytes": 50331648,
-      "sha256": "798756f905375f36e1f856ec8edd37a6cdf674db8824ba1f050bc99063b2f6c9"
+      "sha256": "21cf2e1fdc5a8d7cde2148910bf3a0c76784e07b707f44fe2ebb445da5587132"
     },
     {
       "name": "part-00001",
       "size_bytes": 50331648,
-      "sha256": "473a9d3e4f04d70efebe44b87b2cbfe1df689ed4c2cdfc3e356d7e7fa1d3f9ff"
+      "sha256": "688332fdb886e07b6c7fe23a39794b27c64744fd0f62bcd43abc9b9a5e77335c"
     },
     {
       "name": "part-00002",
       "size_bytes": 50331648,
-      "sha256": "97433a90bbbbafdb1159b188b0464677b242ff34b5c7f453b049688674cd3aee"
+      "sha256": "60401529280c0566c89308dd2e9fc5208ff1d66917d1b2edf743d51a7be87ccf"
     },
     {
       "name": "part-00003",
       "size_bytes": 50331648,
-      "sha256": "b4dd31370e1c261a1c43e21e062aa8ba631ff466f26a2a2784d0dfabefa6da4d"
+      "sha256": "81ebb2b3a53495f3d397499aa7d5b0430f043ae9309793dfc8f4e1131ec7ff73"
     },
     {
       "name": "part-00004",
       "size_bytes": 50331648,
-      "sha256": "10ed9e3b89c53219a73621f8bfcf953b9180dec3afa30ba06f9edd61cf9cb361"
+      "sha256": "19ba74da92c151eca23ec9a8d36db71016a7264b14d70f038c5843f80ab25943"
     },
     {
       "name": "part-00005",
       "size_bytes": 50331648,
-      "sha256": "8feda7f484a73ef9c9eddc9b8c705586cad75d9eb314ba614fccd791915a7d03"
+      "sha256": "eef88eab4429611d48e7b2b8194b7954fc9f0eb2fa2008be3ebe401a847026d6"
     },
     {
       "name": "part-00006",
-      "size_bytes": 23724032,
-      "sha256": "463e21c90a61b8b87c8893cd6625b316d4a18e50d04cb1aa280d9523250020ca"
+      "size_bytes": 30351360,
+      "sha256": "2f520bf0d9b887cd81a55c3963602779aabded232607236b83dbac1548247717"
     }
   ]
 }
