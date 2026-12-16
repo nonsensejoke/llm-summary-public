@@ -1,44 +1,44 @@
 {
   "format_version": 1,
   "database": "article_summaries_kr.db",
-  "size_bytes": 329302016,
-  "sha256": "394eeebd841aa08432157e4765495a0e7e00e4ae3f3a45e92987ee407b43a4a3",
+  "size_bytes": 329322496,
+  "sha256": "bafad328fcf3a806aa4d0c28e27d181e64104225228f31cdaa81121991af7898",
   "chunk_size_bytes": 50331648,
   "parts": [
     {
       "name": "part-00000",
       "size_bytes": 50331648,
-      "sha256": "2d62e92b67109d880a95be505d84a1a91b6aea390df4ac217ea9925ede98189b"
+      "sha256": "5e13596ed04b64c21d2fd175fbc06ba7ff5e9e01f96a12b503476e637085253d"
     },
     {
       "name": "part-00001",
       "size_bytes": 50331648,
-      "sha256": "044ebb774528300c03dd4118f9c44804d59f6d24ee192cef5cc87d44f84bc9a2"
+      "sha256": "0de35b1faca37601710a6d056a2cca4da1cde16b5909576faeaa50eef3de5377"
     },
     {
       "name": "part-00002",
       "size_bytes": 50331648,
-      "sha256": "88fa1f38280c2ef4a246ddf7e425a9dab7920abb04f55808669dd0cb1457e940"
+      "sha256": "4123c16fd07af48217e5c63932a545817bb4aae03431fbe5eeea10ff83a7ca6f"
     },
     {
       "name": "part-00003",
       "size_bytes": 50331648,
-      "sha256": "c186b85e3bda342e794021438bf9c5c630b6beb149f0a1d0e009ce6170846063"
+      "sha256": "7e628bd165d4516a9250a3ae17ff4996290d7bcde4844dd2bc8ac770ce04a7c0"
     },
     {
       "name": "part-00004",
       "size_bytes": 50331648,
-      "sha256": "c5945558cb8eafc596a442de16b9f2fb5d3485273dd63365d26adb49515a3f48"
+      "sha256": "90a22dd5efad9ce98a1078df366a66867f28d86c7ee69bd80d22e7083e1cfb18"
     },
     {
       "name": "part-00005",
       "size_bytes": 50331648,
-      "sha256": "ddce9c71d1df8a5582e6da0f07f81fee8a10ca149049730c3ce9ee231b647d99"
+      "sha256": "717a2c5597ef37b4e38e17ebbbcecfdc175a9bb8f1a3a346d727f87897017c59"
     },
     {
       "name": "part-00006",
-      "size_bytes": 27312128,
-      "sha256": "a503acac523dbda78a077f89024bfd1796c2ed5b67e30026bbc298b3925386b6"
+      "size_bytes": 27332608,
+      "sha256": "87acc7ae036a41f823ef143707d3d8247abda157753cf1925d3aede11f298356"
     }
   ]
 }
