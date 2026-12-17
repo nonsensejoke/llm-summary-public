@@ -13,4 +13,4 @@ Database volumes:
 article_summaries.db: 340041728 bytes (324.29 MiB), 7 part(s)
 article_summaries_kr.db: 341585920 bytes (325.76 MiB), 7 part(s)
 article_summaries_en.db: 338350080 bytes (322.68 MiB), 7 part(s)
-article_summaries_ja.db: 341364736 bytes (325.55 MiB), 7 part(s)
+article_summaries_ja.db: 342851584 bytes (326.97 MiB), 7 part(s)
