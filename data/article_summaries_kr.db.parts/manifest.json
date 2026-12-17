@@ -1,44 +1,44 @@
 {
   "format_version": 1,
   "database": "article_summaries_kr.db",
-  "size_bytes": 339738624,
-  "sha256": "770cfaa0a2975458ce727b7a3b039f7e5919d7775b8a64f085c40cd9953f7750",
+  "size_bytes": 341585920,
+  "sha256": "8ae495ab9219de2013956a378c14a7a5792d1da7514e046924104de8fcb2790e",
   "chunk_size_bytes": 50331648,
   "parts": [
     {
       "name": "part-00000",
       "size_bytes": 50331648,
-      "sha256": "33dfaf1fb9e1b1f98c06434ce6c09cd865ebda2b7b1a2747bb380b07b4e92ee8"
+      "sha256": "307abf7b189bebf1af2f961bf204e27f929b8cfade93dd2674eb7c11851c45f8"
     },
     {
       "name": "part-00001",
       "size_bytes": 50331648,
-      "sha256": "2114ab2294110f3ba5c6318e43e2bf1ac6cee7bc82d610ab48695c29e149e7e3"
+      "sha256": "fd04053fc2cfd1ea7fb90d6b0e2b13353ef93301b2a2e831f2b9b24fb6b3656b"
     },
     {
       "name": "part-00002",
       "size_bytes": 50331648,
-      "sha256": "b1a13c3da50bc22e616b4029c21081c01d6f94fab085724bebb832f2f30eaa0a"
+      "sha256": "0a9454283c1a83a46585bf012172cc7c5208a8ae679a493c29c650dda6f6621a"
     },
     {
       "name": "part-00003",
       "size_bytes": 50331648,
-      "sha256": "896e4f29f39eaf715d6ee03a42ea4bb5b27a1057437292fbdf932b010df6db69"
+      "sha256": "279f1f63b3f3aef9f91469013dcb8dbebad3f2d1e7530b40540488a89e7089c6"
     },
     {
       "name": "part-00004",
       "size_bytes": 50331648,
-      "sha256": "49bd4ce5fb6d8d7b3224849b34b8ef6067f3df756c6ccfdea042f22ca70172b0"
+      "sha256": "0490258eae0bfa730ac8a54814a7b4721c58320d04e92803830512b5818ce3c9"
     },
     {
       "name": "part-00005",
       "size_bytes": 50331648,
-      "sha256": "529e0763e2f7b82c25a908de8880ef2fe92f4f661867731ddf58c1ced2cf899a"
+      "sha256": "40ed3a78e4516947e2ad5951b26b04f1663b4c1b84a7366710b898e45c5f10f9"
     },
     {
       "name": "part-00006",
-      "size_bytes": 37748736,
-      "sha256": "60dc29dc194e87f616e22ec0982a69773257bbfdff96d768f08aad25d4dd2c39"
+      "size_bytes": 39596032,
+      "sha256": "3852951dd0bdd199bf7a692d88927a50fd6a502fb1a4d2ffefbfdbbe1f047220"
     }
   ]
 }
