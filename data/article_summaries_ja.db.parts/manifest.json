@@ -1,44 +1,44 @@
 {
   "format_version": 1,
   "database": "article_summaries_ja.db",
-  "size_bytes": 345686016,
-  "sha256": "47b09b71ac02cb5ce6044110254a2ed6ac52b072043c28187050fca5556cb59c",
+  "size_bytes": 347168768,
+  "sha256": "574379aeea26a96c455147774696919437622896d55634033e260486c0abe73a",
   "chunk_size_bytes": 50331648,
   "parts": [
     {
       "name": "part-00000",
       "size_bytes": 50331648,
-      "sha256": "e0ebbb3d103e046c9338201cec319b0a7695dd44ebbdd80fa7d8d2cc2ad174cc"
+      "sha256": "0c9d6ba43340388ceee87f6cfda3dd68b6eb6606cd867fa6c0f4622aae16b87d"
     },
     {
       "name": "part-00001",
       "size_bytes": 50331648,
-      "sha256": "0fb0ebe867ef4dcfb3f34d04ea31308887b9846df3a0db886153aadd3a420fbd"
+      "sha256": "e75c4e8a60b775b5c84a38fad828a96e6f0f1d9cd9221e465c706ae032d866d7"
     },
     {
       "name": "part-00002",
       "size_bytes": 50331648,
-      "sha256": "4ccd95917fce470a5db8bb14aeeb1abea5a92787321f9a9a1beea3e634624de5"
+      "sha256": "4d8112d621e691614e91d8084a3e59f76dd0776d01b6de32f3c44c2b5ba10b98"
     },
     {
       "name": "part-00003",
       "size_bytes": 50331648,
-      "sha256": "940b223451aef572fba2f54af34caf74e5862773a66b41e50d36ca335c715d3b"
+      "sha256": "7c4569c520c1bbbc51b04d56b8991294d263660dee2871f6de3209e210486e42"
     },
     {
       "name": "part-00004",
       "size_bytes": 50331648,
-      "sha256": "0362bfb673c3dcb4b1e6f94ab7cd3cc918f00931958fe6ff58cb5f4064ec8297"
+      "sha256": "eee21e29b912daa2d70a192e3c05a583de5903a7c58deacb134a070556aaf922"
     },
     {
       "name": "part-00005",
       "size_bytes": 50331648,
-      "sha256": "49113ab2f3f22084d33d4838b7939f63c3de5a56cbc534daeac7664d1985c080"
+      "sha256": "1c27b552591ba778a18b4fe43299f63f7f127d899574659c170a0e554d08241c"
     },
     {
       "name": "part-00006",
-      "size_bytes": 43696128,
-      "sha256": "11e71e7b05719770bac02ec54603e8b74922aae9bd2d7899aa715ded06e7121f"
+      "size_bytes": 45178880,
+      "sha256": "08284c141682bb14d50732da8e5c937a8080e4a40da3874ca2c18ac6f95ce4a7"
     }
   ]
 }
