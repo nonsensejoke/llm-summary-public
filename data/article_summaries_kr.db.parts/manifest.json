@@ -1,44 +1,44 @@
 {
   "format_version": 1,
   "database": "article_summaries_kr.db",
-  "size_bytes": 345858048,
-  "sha256": "e0eeba1a3b7b7b6e1524c2fdace7386a303efa02b87cb828e161e8de1abfbe80",
+  "size_bytes": 348172288,
+  "sha256": "2ca65876b4f81387c185d1d21a0a3174efca8ebc007d72574df7eeabd074208a",
   "chunk_size_bytes": 50331648,
   "parts": [
     {
       "name": "part-00000",
       "size_bytes": 50331648,
-      "sha256": "761672d35e200eca0b5bc31f13b34fdcd8a0f0f7c6e4363caa39ace9da6b7c72"
+      "sha256": "22ca940524028b875bc962a14bfd4a36a2b854cd82ab5027e3545f3cae491a89"
     },
     {
       "name": "part-00001",
       "size_bytes": 50331648,
-      "sha256": "06b0566b31ba35072bdc6ba91d81e34eba4cd7144381334de14cc06dbf61878b"
+      "sha256": "457eaa0934f42ed2f9189d43f8425ac8659a9eac06eef3b1a8edfa7000def9ab"
     },
     {
       "name": "part-00002",
       "size_bytes": 50331648,
-      "sha256": "540dd7ba73aed6d0224f593f694989b03f65789e53a471823ba9772fb0c9fc6b"
+      "sha256": "7f5fe275d5c40edb528acc7824140c02704693fe66468bd1c2e0847a0b8c43b3"
     },
     {
       "name": "part-00003",
       "size_bytes": 50331648,
-      "sha256": "04f0ba014f670ff9329b3db07a4dae264c9e456bea2757022775686d9695d77c"
+      "sha256": "846fc1c13c7e21c4e050a93322cbf3311f2d9b3f79cf16f314f7e6a04c97f837"
     },
     {
       "name": "part-00004",
       "size_bytes": 50331648,
-      "sha256": "6b7c9fbee22c67cdc4d0898b68dffdb59c2be0257ca3cfd535ec6b2d01473003"
+      "sha256": "b84a0dd7db8c12758e82516041f900fe092a1213e3936e41418a388e039026b0"
     },
     {
       "name": "part-00005",
       "size_bytes": 50331648,
-      "sha256": "15b212d0f54afbf9a6dba75a9772a375e28f470580a82101e851f569c8f3c67f"
+      "sha256": "0b4cdb0cb6b706f4035d288527d0df18efb0fe094c19267f65049e1a1f46eee0"
     },
     {
       "name": "part-00006",
-      "size_bytes": 43868160,
-      "sha256": "e68703c35229983c2359a341f26fa57888ea224d4e1edc566b12e1762dabf7fe"
+      "size_bytes": 46182400,
+      "sha256": "bb527d7ff11de3e840b946623c35aa3e8d6cb4123bdccb907e5fe9a1e0b900f9"
     }
   ]
 }
