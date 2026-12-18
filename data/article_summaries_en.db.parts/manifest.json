@@ -1,44 +1,44 @@
 {
   "format_version": 1,
   "database": "article_summaries_en.db",
-  "size_bytes": 342581248,
-  "sha256": "861bd886b70a223a756bd9faa920e707810256a6806a18273819e0ad35199293",
+  "size_bytes": 344391680,
+  "sha256": "7bea048b6e137b571f5c58d0577196bae7fa7871f39d675935956b89fc88cf1c",
   "chunk_size_bytes": 50331648,
   "parts": [
     {
       "name": "part-00000",
       "size_bytes": 50331648,
-      "sha256": "88712261e54f389bf5b38edcbd38c4714f9e714924b214ca38e8fcf0564c2fe2"
+      "sha256": "17a6c3711108848d58045176da6f73a3f3f17d08bf2e34940b59f4d457115b54"
     },
     {
       "name": "part-00001",
       "size_bytes": 50331648,
-      "sha256": "623b21c8e0dfeebee4bbaaa49161ee2bda2a1ce6f0180aafce9c5066245df326"
+      "sha256": "8d0f53159267e520dc162c593f2de4b9e7ddd997d7aa08d26a51ea145317efa1"
     },
     {
       "name": "part-00002",
       "size_bytes": 50331648,
-      "sha256": "dbeb2f94cf23f15297fa17dcfaace13bda513abfd588415c5681a63357f35d34"
+      "sha256": "5c0d4b12cae03699076070f027882d20120cc01b1c68e9a65bf060b288dfcd1f"
     },
     {
       "name": "part-00003",
       "size_bytes": 50331648,
-      "sha256": "9a8bff59800ea39d7bae7ac36a9c5279052cea0b84ac7378fbfb6d6166a3d474"
+      "sha256": "67745987fdece852fa60ed1856fbdb5eb61fc1068551153f23b0c39826647bfa"
     },
     {
       "name": "part-00004",
       "size_bytes": 50331648,
-      "sha256": "a02f3033d25a80159371dfe48077ee054299e439949ec0d04b369e64c8b141c4"
+      "sha256": "f93b9e21729f8fd6f5d26165f345c1ebf71cd9139976845ccfe30af41aa1d0ad"
     },
     {
       "name": "part-00005",
       "size_bytes": 50331648,
-      "sha256": "f9f10c9f99e9bc582934d85ce861ed81b0bca8d823a244a4651f6bd06852d73f"
+      "sha256": "6384590852baf63f0bb8bb97d91ff1487bceee0dcf69c3b3c20c63fe7f0db655"
     },
     {
       "name": "part-00006",
-      "size_bytes": 40591360,
-      "sha256": "5dff68039132fda04e02aab06d97ffa578b203e8660f1723034d2959853f9698"
+      "size_bytes": 42401792,
+      "sha256": "f2e897290523116cc025c34e4c7fe7bb97c10d74fc9815d838b507559ea753ab"
     }
   ]
 }
