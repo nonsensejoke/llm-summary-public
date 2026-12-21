@@ -1,44 +1,44 @@
 {
   "format_version": 1,
   "database": "article_summaries_kr.db",
-  "size_bytes": 349003776,
-  "sha256": "aac4891e2252f00d50fdc75e60ff227bd8885a337a6a557e17b67b4f6a5f1cd9",
+  "size_bytes": 350867456,
+  "sha256": "c659359d1d185929be1806dc441c877ca0e63df49f3fc4cc8c439acfcafbb342",
   "chunk_size_bytes": 50331648,
   "parts": [
     {
       "name": "part-00000",
       "size_bytes": 50331648,
-      "sha256": "73adcbe81a471f7ba54878e98382acb66bc90e65e1d0b898b49ed40f22854104"
+      "sha256": "3dcc52c825f996fd8e6c7edc460a04b98ab24f94cdad1b313b678ee4931ae85f"
     },
     {
       "name": "part-00001",
       "size_bytes": 50331648,
-      "sha256": "6bc8d29054b8b298581468479a35304a22e72df667067ab6de77f100fca3979a"
+      "sha256": "6852abf049e9b6cabab6b189135fb81bfebc72e571b6c952aa461a8903754397"
     },
     {
       "name": "part-00002",
       "size_bytes": 50331648,
-      "sha256": "70d3c6e2da96fef9f9fb59a1830c9a5655501ca1eef5b8b9145448f1ae00b663"
+      "sha256": "af1b02ee7ffad6904c6c8250c9b2c78a12f670fc96a2a7c2a73e5bb53d077bbf"
     },
     {
       "name": "part-00003",
       "size_bytes": 50331648,
-      "sha256": "9d17f5fab853fee20f67f37cb6ce3df1cd99a5177a14ae1cb34c97e535167e06"
+      "sha256": "d547a0b3f1ab1017d46738d1c77297977329fd8617312e981d81f13ca7a2fff5"
     },
     {
       "name": "part-00004",
       "size_bytes": 50331648,
-      "sha256": "531fd455dac5b4dfae27527883a08ef1d8a5d0187525ea2a7230915d432cc858"
+      "sha256": "7a0e7aa3e321d71b5b24cbff267fafdfc757bdc750d020cb7822408d92d469cc"
     },
     {
       "name": "part-00005",
       "size_bytes": 50331648,
-      "sha256": "295da826ccfdfeb4a20faf1cc141add0af6a726da55400af731350c4051cee5e"
+      "sha256": "d6689b0882af52ea31adb16cea8860740d7b76ae6fdc4d27742f29dc145ac076"
     },
     {
       "name": "part-00006",
-      "size_bytes": 47013888,
-      "sha256": "c04b011aa0756ea394f2acb8c17bbc4070705e84b679c021f5983335b50e9ab3"
+      "size_bytes": 48877568,
+      "sha256": "f95ff86176aadc90e8b1e0160ddc82d003ee82182e62d09c5cfaba546f3150f9"
     }
   ]
 }
