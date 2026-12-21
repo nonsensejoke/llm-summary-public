@@ -1,44 +1,44 @@
 {
   "format_version": 1,
   "database": "article_summaries_en.db",
-  "size_bytes": 345198592,
-  "sha256": "7abe9f5f408e86cdb4f04c2d2a1dcad13ee7c142d3d7e37ae649e43388f5b3b5",
+  "size_bytes": 347492352,
+  "sha256": "beca581655cd43034c567fc41048a2bb37936351aa0325ccc4478489b3e6e3d6",
   "chunk_size_bytes": 50331648,
   "parts": [
     {
       "name": "part-00000",
       "size_bytes": 50331648,
-      "sha256": "faf40eb6242242661c1dba326d5fae5136c8c794100aa2e90e9c798901569385"
+      "sha256": "fd0402c1b8f5c26d7903813083a23bb7a2a142343991d4206d89e74ee5944642"
     },
     {
       "name": "part-00001",
       "size_bytes": 50331648,
-      "sha256": "47878cb95c97a0a428de4504fc1b76332d0b945a545cc06fe7667212983c714d"
+      "sha256": "529a33fb02ee6b09fe8cd707a1a375304b62bcd5f89d27fd2332c01a33b9ca46"
     },
     {
       "name": "part-00002",
       "size_bytes": 50331648,
-      "sha256": "6c0cfd24a484c0fa2d10761e0ab453a29158e623803dcd8cfa55941e75f57557"
+      "sha256": "11a38012292b8038c01a9daa487dfb77a0f4c7a456bc858bfb0c6d174e82c2a1"
     },
     {
       "name": "part-00003",
       "size_bytes": 50331648,
-      "sha256": "c632bbe3812b995faf37ae0dfaaf896b6ac48dcae1c4960b9ffd22198e7ebb86"
+      "sha256": "e95d1084110b2854060a1492011793bf1862167276c9a903fe5ecaf8b4bffd04"
     },
     {
       "name": "part-00004",
       "size_bytes": 50331648,
-      "sha256": "bdde4e2d8d8e41accb0e4163f50c6ab636cca8e814f93be0f684e668dd15d36d"
+      "sha256": "d70066f9cce08bd083530bff9ee66f995173333219c6ba11a9ea3d4e789e504a"
     },
     {
       "name": "part-00005",
       "size_bytes": 50331648,
-      "sha256": "bd76b7c5d54d6091a514ccbdfd737a5a9e310da0435efde14636393a5d560366"
+      "sha256": "5971bd264ac72fa084e55c2c26b4757082fdc9dc2278e60d045e118cedfba8d5"
     },
     {
       "name": "part-00006",
-      "size_bytes": 43208704,
-      "sha256": "e2e67c46b37072edc62c0e2c4f2b1b44e3b812c9a1946659dfbb61287cd9ed54"
+      "size_bytes": 45502464,
+      "sha256": "7a3b06d00fe5ac5127702f76d9d2374960ed9017630464e2cc5ed7a162d54c05"
     }
   ]
 }
