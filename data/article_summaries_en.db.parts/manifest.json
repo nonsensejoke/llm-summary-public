@@ -1,44 +1,44 @@
 {
   "format_version": 1,
   "database": "article_summaries_en.db",
-  "size_bytes": 347492352,
-  "sha256": "beca581655cd43034c567fc41048a2bb37936351aa0325ccc4478489b3e6e3d6",
+  "size_bytes": 348811264,
+  "sha256": "7897af473f2f96b620f677b03610378cf1bb57015e30fbc5e5e8a16b32b0d5df",
   "chunk_size_bytes": 50331648,
   "parts": [
     {
       "name": "part-00000",
       "size_bytes": 50331648,
-      "sha256": "fd0402c1b8f5c26d7903813083a23bb7a2a142343991d4206d89e74ee5944642"
+      "sha256": "711ce02ff54aa78fbd13e6732e85a04593d85d46598be78c87e236fae5dd84f9"
     },
     {
       "name": "part-00001",
       "size_bytes": 50331648,
-      "sha256": "529a33fb02ee6b09fe8cd707a1a375304b62bcd5f89d27fd2332c01a33b9ca46"
+      "sha256": "7c3fdfe22d12ccaf21bc0be75a38c3c8dadbf187e36132a5f6d041fb73ee7c8c"
     },
     {
       "name": "part-00002",
       "size_bytes": 50331648,
-      "sha256": "11a38012292b8038c01a9daa487dfb77a0f4c7a456bc858bfb0c6d174e82c2a1"
+      "sha256": "0308cd6cbb1e0312aa35e6804933c0a804bf67f3f19c7180f965eb98f918e1ac"
     },
     {
       "name": "part-00003",
       "size_bytes": 50331648,
-      "sha256": "e95d1084110b2854060a1492011793bf1862167276c9a903fe5ecaf8b4bffd04"
+      "sha256": "b2de72c66d10aea70cfec7dec38dcff1574068e6a2391ea32432981ce7215bc5"
     },
     {
       "name": "part-00004",
       "size_bytes": 50331648,
-      "sha256": "d70066f9cce08bd083530bff9ee66f995173333219c6ba11a9ea3d4e789e504a"
+      "sha256": "b7f4d5c1eab5e74b6f98c4bb9970cb1f0a2c991bdcff3ea1408196c76018e0a0"
     },
     {
       "name": "part-00005",
       "size_bytes": 50331648,
-      "sha256": "5971bd264ac72fa084e55c2c26b4757082fdc9dc2278e60d045e118cedfba8d5"
+      "sha256": "dc4a5ec0148ffd70c6e60f58d68b5cf2d1c73aca0d1d79bbbeab2c56a5a5408d"
     },
     {
       "name": "part-00006",
-      "size_bytes": 45502464,
-      "sha256": "7a3b06d00fe5ac5127702f76d9d2374960ed9017630464e2cc5ed7a162d54c05"
+      "size_bytes": 46821376,
+      "sha256": "ee8691c58b3a18c0862f8e4486ea90fa0686002c72456fe2bfa277672133b8ff"
     }
   ]
 }
