@@ -1,44 +1,44 @@
 {
   "format_version": 1,
   "database": "article_summaries_en.db",
-  "size_bytes": 349351936,
-  "sha256": "f8562bc816e66c70bff4e25869ca77db4e7f2f678e9125f8690e06cc79727d53",
+  "size_bytes": 351641600,
+  "sha256": "49cba16c388cf2ba086ff3507074a1d5e9988e7219f16b54ef24c338ce72be7d",
   "chunk_size_bytes": 50331648,
   "parts": [
     {
       "name": "part-00000",
       "size_bytes": 50331648,
-      "sha256": "2920968b376d51fd2549285076ad49099cdff769c39b3f8d1b88289b6fbe9f61"
+      "sha256": "ebefb05616f51aaf1b502616ab16108d2059bf8ac5c1a6d7a225965c30137e70"
     },
     {
       "name": "part-00001",
       "size_bytes": 50331648,
-      "sha256": "a815899fbef245aa58d1d6a3569186c931b1b3c5e1d995b8daead9fd4858ffb4"
+      "sha256": "41517bffdca539903ce93498432bf2f74abe5ae13083a05f3953732807c09ec6"
     },
     {
       "name": "part-00002",
       "size_bytes": 50331648,
-      "sha256": "250bf55454a7308c62cf291e1f81a06351efa1512bd3092b624270831bc136c2"
+      "sha256": "c8e09fb98098ea841596682d33eb1579dccf35375621a0bf03694d1389ab14eb"
     },
     {
       "name": "part-00003",
       "size_bytes": 50331648,
-      "sha256": "54eda7c7de92983c3e4cb313b2bfebef622edace778a0d5d97dec12a6c42643e"
+      "sha256": "7406d4968d5e8f1b746424c3d03d6644951ab1765bd8a8af0333c12a3cccb2b1"
     },
     {
       "name": "part-00004",
       "size_bytes": 50331648,
-      "sha256": "976935221672a8f8ca44a6d9c16fbae158e1434a6d480b69264a9f2ee24a9b72"
+      "sha256": "dc198cab242c83e3075a8b19b65888c40e23d02ba4b361a01ea784c0bd255458"
     },
     {
       "name": "part-00005",
       "size_bytes": 50331648,
-      "sha256": "8bacf2dc9bcd082233bd5763804da2eb21146d6208612c844658569fbfcdd4ed"
+      "sha256": "7a70ca919421b5dbb27c98edf2c9100873fee0b839e27d8f46d17e979c149e77"
     },
     {
       "name": "part-00006",
-      "size_bytes": 47362048,
-      "sha256": "0877d513f6790537029f8b4d2b58eb093b3284d9251d087cec8a46f3b2576f6e"
+      "size_bytes": 49651712,
+      "sha256": "583106adebb2abfc7ca44707f856a9b6204cf686b0007385e8fa1d7426a1bcb9"
     }
   ]
 }
