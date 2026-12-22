@@ -1,44 +1,44 @@
 {
   "format_version": 1,
   "database": "article_summaries_ja.db",
-  "size_bytes": 350679040,
-  "sha256": "dffd23e34a953087c8d616d29865da272858a034baf33f1ee0637b45ed12540a",
+  "size_bytes": 352186368,
+  "sha256": "6de27219d6709a8a1abef51744e41c4b52c0c15f1a86a8dd5170c1e77b5d1b6e",
   "chunk_size_bytes": 50331648,
   "parts": [
     {
       "name": "part-00000",
       "size_bytes": 50331648,
-      "sha256": "63a086ef0290d4d4f6a6e3390d6d580b1aa6c4404a9b2c81b704f75270a2d432"
+      "sha256": "f5b900b8a5172b12ecc3ee3be20718fc12be2e362d44af89eff8285e081ee140"
     },
     {
       "name": "part-00001",
       "size_bytes": 50331648,
-      "sha256": "6dd8c6362262748d0579e21e0e84f69aabdab0194588317b5552b2cd9110f2ac"
+      "sha256": "b5fa7c37364a5459d7ae77941d1193c05dde0c6c94e943c09feab0387501a8a8"
     },
     {
       "name": "part-00002",
       "size_bytes": 50331648,
-      "sha256": "c77ede17d4515f79181006a011a66e52c0337527174cdc84843d1726dc78e9e0"
+      "sha256": "2fca8e39a250d075525cdb64ca764ced6674db8365479f8b143583f417f74ea0"
     },
     {
       "name": "part-00003",
       "size_bytes": 50331648,
-      "sha256": "286ec3223981dc5ec3ff60eb3e88719c9e08500fa05d3a0c65f176a0736e1c32"
+      "sha256": "d72608a84ea5324de413f06cc187c029a3fdec4e0a57c8e83da949fee285184a"
     },
     {
       "name": "part-00004",
       "size_bytes": 50331648,
-      "sha256": "e61ea06ad415e66de2b1e87b2ae14eec6ff96a20d549155b758cc5c3669afa91"
+      "sha256": "fd3c22cda160a0e77937999cc44d13f66c8727a2061309be1280529380fc04ca"
     },
     {
       "name": "part-00005",
       "size_bytes": 50331648,
-      "sha256": "01c51c1e16642bc9087579dd8f1da85db4b4b1fbcbfd96159da5bfa8fff8f5c7"
+      "sha256": "3c43bc7b0017bac4d485dbd6fb11e04c6f3d109b79d940c788c2a31d37a8c7dc"
     },
     {
       "name": "part-00006",
-      "size_bytes": 48689152,
-      "sha256": "e5110048513934053ac5f41ca7e5eca3ff08c91ea3975d5166194bc7436f9749"
+      "size_bytes": 50196480,
+      "sha256": "2fd16596e963e3c5123191ccecb7c376e977fda29991033445750e413cef7de6"
     }
   ]
 }
