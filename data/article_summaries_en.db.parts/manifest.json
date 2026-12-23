@@ -1,49 +1,49 @@
 {
   "format_version": 1,
   "database": "article_summaries_en.db",
-  "size_bytes": 356188160,
-  "sha256": "a481269da790480ced65253716df2c22f0fe2e00a8db4caa1275ae97448a520f",
+  "size_bytes": 358490112,
+  "sha256": "3f2a7f8dda8ecabb57d809cb5184fe947d8854784637210dd108acbde4caa2ff",
   "chunk_size_bytes": 50331648,
   "parts": [
     {
       "name": "part-00000",
       "size_bytes": 50331648,
-      "sha256": "bb56421ce41ffb23afb7fe480c42bce7062a8c2b7b2c180b1605f3d450116511"
+      "sha256": "ecc7604b1a16c872260255ae539b6c655c18879d2476cf22e5ab631daa4f4ff2"
     },
     {
       "name": "part-00001",
       "size_bytes": 50331648,
-      "sha256": "617f2185e6ea75c16295cac8b4c0da5e46a69d44dc13c7ac1fb2d8bf366b46a2"
+      "sha256": "3be363cca1194cbc35b799c069374f0d785388bca3f7d155883b23504f4f3569"
     },
     {
       "name": "part-00002",
       "size_bytes": 50331648,
-      "sha256": "103d5c21e3cbd526e87537a0ceb9b0f32da74e970d526a803c57f0ddf07e54dc"
+      "sha256": "7c64c7e89921b4a2f6c21a6eaf654838f1f6d69d9e690489b0b89dc0235e92db"
     },
     {
       "name": "part-00003",
       "size_bytes": 50331648,
-      "sha256": "8a5bdb0dcda96c60bed6880c7a76838d142a3a8aef1f4fed5f564e67dd71e053"
+      "sha256": "86a7d1517247b75f61931799367022698b58db8f6da51d7697d4b65bdefbf7d7"
     },
     {
       "name": "part-00004",
       "size_bytes": 50331648,
-      "sha256": "e4bf525121e291c43c6b33472451e4d940f612fe82290f5d763182d4730803b1"
+      "sha256": "20cfc7ba3977655259aa28bc20f457fbe78cc7c65fdd4c57bed945b62be96d93"
     },
     {
       "name": "part-00005",
       "size_bytes": 50331648,
-      "sha256": "c3a17c0e6ef0d9f7d9ace4d81efb94289dc7f23ab0d30e2fa0b475832afd35e5"
+      "sha256": "000d65957e6c71783e875db85dafb076e8991f77645cd8b47c141c21ed220030"
     },
     {
       "name": "part-00006",
       "size_bytes": 50331648,
-      "sha256": "967ce65543d59690dd1497ed4e3ed0465c227ef4c96a3c7249f52a2cf1fa9b2b"
+      "sha256": "0da688f8e125f652c84f84a11d8a74120ae879781418e7badbe520de1de944b9"
     },
     {
       "name": "part-00007",
-      "size_bytes": 3866624,
-      "sha256": "daf7d72e8f23008be0902d99ba2457be24dd1a0767a55a7c3fc6ee45ed66c9be"
+      "size_bytes": 6168576,
+      "sha256": "c67eaacced479fb281a41e184aed5c0e5f7af97b6643dbd19d4759e826c38c9b"
     }
   ]
 }
