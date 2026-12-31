@@ -11,3 +11,4 @@ Source metrics:
 
 Database volumes:
 article_summaries.db: 385818624 bytes (367.95 MiB), 8 part(s)
+article_summaries_en.db: 380813312 bytes (363.17 MiB), 8 part(s)
